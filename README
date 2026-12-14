@@ -1,0 +1,17 @@
+# JabRef2Word
+
+A lightweight, live type-ahead Word add-in (`.dotm`) built via PowerShell that reads your live JabRef `.bib` file directly—no MiKTeX, no BibTeX path-space errors, and no manual re-exporting.
+
+## Features
+- **Live search as you type (`Alt + C`):** Filters by author, title, year, journal, or citation key on every keystroke.
+- **Instant sync:** Reads your `.bib` file fresh every time you open the search popup.
+- **One-key bibliography (`Alt + B`):** Scans all citations in your document and generates a formatted References list.
+- **Switch libraries anytime:** Built-in **Change .bib...** button inside the search dialog.
+
+## Installation (Windows)
+1. In Microsoft Word, enable one-time VBA build access:
+   **File → Options → Trust Center → Trust Center Settings → Macro Settings →** check **Trust access to the VBA project object model**, then close Word.
+2. Open **PowerShell as Administrator** and run:
+   ```powershell
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+   .\Install-JabRef2Word.ps1
