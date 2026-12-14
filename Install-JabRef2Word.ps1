@@ -249,7 +249,7 @@ End Sub
     # --- UserForm: Live Type-Ahead Search Popup ---
     $frm = $vbProj.VBComponents.Add(3) # vbext_ct_MSForm
     $frm.Name = "frmCiteSearch"
-    $frm.Properties.Item("Caption").Value = "JabRef2Word — Live Citation Search"
+    $frm.Properties.Item("Caption").Value = "JabRef2Word - Live Citation Search"
     $frm.Properties.Item("Width").Value = 500
     $frm.Properties.Item("Height").Value = 290
 
